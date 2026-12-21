@@ -1,0 +1,32 @@
+license = "MIT"
+
+modLoader="javafml"
+loaderVersion="[1,)"
+
+[[mods]]
+modId = "${id}"
+displayName = "${name}"
+version = "${version}"
+authors = "Apollo, Angelic_Aether"
+description = "${description}"
+
+logoFile = "pack.png"
+displayURL = "${url}"
+#issueTrackerUrl = "..."
+
+[[mixins]]
+config = "deeper_oceans.mixins.json"
+
+[[dependencies.${id}]]
+modId = "lithostitched"
+type = "required"
+versionRange = "[2.0.6,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft}"
+ordering = "NONE"
+side = "BOTH"
