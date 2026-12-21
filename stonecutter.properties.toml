@@ -1,0 +1,27 @@
+# See https://stonecutter.kikugie.dev/wiki/config/properties#centralized-properties
+mod.id = "deeper_oceans"
+mod.name = "Deeper Oceans"
+mod.group = "dev.worldgen.deeper.oceans"
+mod.url = "https://modrinth.com/mod/deeper-oceans-svus"
+mod.sources = "https://github.com/Angelic-Aether/deeper-oceans-svus"
+mod.description = "Oceans, but deeper! Wild, isn't it?"
+mod.version = "2.0.1"
+
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19-SNAPSHOT"
+
+["26.4"]
+mod.mc_releases = ["26.4"]
+
+[fabric."26.4"]
+mod.mc_compat = "~26.4"
+deps.fabric_api = "0.169.0+26.4"
+deps.mod_menu = "22.0.0-beta.1"
+deps.apollib = "1.2.6-fabric-26.4"
+deps.lithostitched = "2.0.8-fabric-26.4"
+
+[neoforge."26.4"]
+mod.mc_compat = "[26.4, 26.5)"
+deps.neo_loader = "26.4.1.4-beta"
+deps.apollib = "1.2.6-neoforge-26.4"
+deps.lithostitched = "2.0.8-neoforge-26.4"

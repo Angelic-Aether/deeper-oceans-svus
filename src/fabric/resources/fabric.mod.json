@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": [
+    "Apollo",
+    "Angelic_Aether"
+  ],
+  "contact": {
+    "homepage": "${url}",
+    "sources": "${sources}"
+  },
+  "license": "MIT",
+  "icon": "pack.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.worldgen.deeper.oceans.platform.fabric.DeeperOceansFabric"
+    ],
+    "modmenu": [
+      "dev.worldgen.deeper.oceans.platform.fabric.compat.DeeperOceansModMenuCompat"
+    ]
+  },
+  "mixins": [
+    "deeper_oceans.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17",
+    "lithostitched": ">=2.0.6",
+    "minecraft": "${minecraft}"
+  }
+}
